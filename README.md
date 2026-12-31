@@ -12,10 +12,10 @@ Six years of delivering paid software and automation projects for clients across
 
 ### Selected Projects
 
-- [Logvista](https://github.com/nicyoong/logvista) — [Brief description]
-- [Noteforge](https://github.com/nicyoong/noteforge)— [Brief description]
-- [42-Minishell](https://github.com/nicyoong/42-Minishell) — [Brief description]
-- [SunwayMinecraft](https://github.com/nicyoong/sunwayminecraft) — [Brief description]
+- [Logvista](https://github.com/nicyoong/logvista) — Indexes and queries log files so a failure cause can be found in seconds instead of grepping by hand.
+- [Noteforge](https://github.com/nicyoong/noteforge)— Offline desktop app for organising notes and knowledge without depending on a cloud service.
+- [42-Minishell](https://github.com/nicyoong/42-Minishell) — A Unix shell written in C with lexer, parser, AST, pipes and process management; systems-level training project.
+- [SunwayMinecraft](https://github.com/nicyoong/sunwayminecraft) — Custom Minecraft server plugin built for a live community server.
 
 ### What I Offer
 
