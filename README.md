@@ -12,11 +12,11 @@ Six years of delivering paid software and automation projects for clients across
 
 ### Selected Projects
 
-- [Logvista](https://github.com/nicyoong/logvista) — Indexes and queries log files so a failure cause can be found in seconds instead of grepping by hand.
-- [Noteforge](https://github.com/nicyoong/noteforge)— Offline desktop app for organising notes and knowledge without depending on a cloud service.
-- [42-Minishell](https://github.com/nicyoong/42-Minishell) — A Unix shell written in C with lexer, parser, AST, pipes and process management; systems-level training project.
-- [SunwayMinecraft](https://github.com/nicyoong/sunwayminecraft) — Custom Minecraft server plugin built for a live community server.
-- [VisualSweep](https://github.com/nicyoong/visualsweep) — Shipped v1.0.0 Windows desktop product: perceptual-hash duplicate photo finder with reversible quarantine, local-only processing and Keygen licensing; Python/Rust/Tauri/React, 380+ tests and a documented security audit.
+- [Logvista](https://github.com/nicyoong/logvista) - Indexes and queries log files so a failure cause can be found in seconds instead of grepping by hand.
+- [Noteforge](https://github.com/nicyoong/noteforge) - Offline desktop app for organising notes and knowledge without depending on a cloud service.
+- [42-Minishell](https://github.com/nicyoong/42-Minishell) - A Unix shell written in C with lexer, parser, AST, pipes and process management; systems-level training project.
+- [SunwayMinecraft](https://github.com/nicyoong/sunwayminecraft) - Custom Minecraft server plugin built for a live community server.
+- [VisualSweep](https://github.com/nicyoong/visualsweep) - Shipped v1.0.0 Windows desktop product: perceptual-hash duplicate photo finder with reversible quarantine, local-only processing and Keygen licensing; Python/Rust/Tauri/React, 380+ tests and a documented security audit.
 
 ### What I Offer
 
